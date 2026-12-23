@@ -61,7 +61,7 @@ PC3 ─┘   Gi0/0  │ 2911 │                                        │ 2911
                      Link 2 : 2.1.1.0/24 (Se0/0/1)  — 500 Kbps
 ```
 
-> 📷 Add your screenshot: `![Topology](images/topology.png)`
+![Topology](images/topology.png)
 
 ---
 
@@ -400,6 +400,50 @@ traceroute 192.168.2.1
 ⏮️ **Start:** EIGRP Successor – Single Path
 
 `EIGRP` · `DUAL` · `Variance` · `Unequal-Cost Load Balancing` · `Feasible Successor` · `Feasibility Condition` · `Metric Calculation` · `Traffic Engineering`
+
+---
+
+## 📸 Screenshots
+
+**Bandwidth config**
+
+![Bandwidth config](images/01-bandwidth-config.png)
+
+**Equal cost 2 successors**
+
+![Equal cost 2 successors](images/02-equal-cost-2-successors.png)
+
+**Interface bandwidth**
+
+![Interface bandwidth](images/03-interface-bandwidth.png)
+
+**Traceroute equal**
+
+![Traceroute equal](images/04-traceroute-equal.png)
+
+**Bandwidth 500**
+
+![Bandwidth 500](images/05-bandwidth-500.png)
+
+**One successor**
+
+![One successor](images/06-one-successor.png)
+
+**Traceroute one path**
+
+![Traceroute one path](images/07-traceroute-one-path.png)
+
+**Show IP protocols**
+
+![Show IP protocols](images/08-show-ip-protocols.png)
+
+**Variance 2**
+
+![Variance 2](images/09-variance-2.png)
+
+**R2 unequal paths**
+
+![R2 unequal paths](images/10-r2-unequal-paths.png)
 
 ---
 
